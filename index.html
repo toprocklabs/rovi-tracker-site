@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>RoviTracker — Know Where Every Asset Is. Always.</title>
+<meta name="description" content="RoviTracker gives fleet managers and business owners real-time GPS tracking, maintenance alerts, and theft prevention across every piece of equipment — from one dashboard." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<link rel="icon" type="image/png" href="assets/rovitracker-logo-small.png" />
+</head>
+<body>
+
+<!-- ============ 1. STICKY NAV ============ -->
+<header class="nav" id="nav">
+  <div class="container nav__inner">
+    <a href="#" class="nav__logo" aria-label="RoviTracker home">
+      <img src="assets/rovitracker-logo.png" alt="RoviTracker" />
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#product">Product</a>
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#testimonials">Customers</a>
+      <a href="#faq">Resources</a>
+    </nav>
+    <div class="nav__actions">
+      <a href="#" class="nav__login">Login</a>
+      <a href="#" class="btn btn--primary">Start Free Trial</a>
+      <button class="nav__hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="nav__mobile" id="navMobile">
+    <a href="#product">Product</a>
+    <a href="#features">Features</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#testimonials">Customers</a>
+    <a href="#faq">Resources</a>
+    <a href="#" class="nav__login">Login</a>
+  </div>
+</header>
+
+<!-- ============ 2. HERO ============ -->
+<section class="hero">
+  <div class="container hero__inner">
+    <div class="hero__text">
+      <span class="overline">GPS Asset Tracking Platform</span>
+      <h1>Know where every asset is.<br /><span class="hero__accent">Always.</span></h1>
+      <p class="hero__sub">RoviTracker gives fleet managers and business owners real-time GPS tracking, maintenance alerts, and theft prevention across every piece of equipment — from one dashboard.</p>
+      <div class="hero__cta">
+        <a href="#" class="btn btn--primary btn--lg">Start Free Trial</a>
+        <a href="#product" class="btn btn--ghost btn--lg">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 3.5v9l7-4.5-7-4.5Z" fill="currentColor"/></svg>
+          Watch demo
+        </a>
+      </div>
+      <p class="hero__reassure">No credit card required · Free for 14 days · Setup in minutes</p>
+    </div>
+
+    <div class="hero__visual" aria-hidden="true">
+      <!-- Mock dashboard -->
+      <div class="mock-window">
+        <div class="mock-window__chrome">
+          <span></span><span></span><span></span>
+          <div class="mock-window__url">app.rovitracker.com/fleet</div>
+        </div>
+        <div class="mock-window__body">
+          <div class="mock-dash">
+            <aside class="mock-dash__side">
+              <div class="mock-dash__side-item mock-dash__side-item--active">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12l9-9 9 9M5 10v10h14V10"/></svg>
+                Fleet
+              </div>
+              <div class="mock-dash__side-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+                Maintenance
+              </div>
+              <div class="mock-dash__side-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l9 4v6c0 5-4 9-9 10C7 21 3 17 3 12V6l9-4z"/></svg>
+                Alerts
+                <span class="mock-dash__badge">3</span>
+              </div>
+              <div class="mock-dash__side-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3h18v18H3z"/><path d="M3 9h18M9 3v18"/></svg>
+                Reports
+              </div>
+            </aside>
+            <div class="mock-dash__main">
+              <div class="mock-dash__header">
+                <div>
+                  <div class="mock-dash__title">Live Fleet Map</div>
+                  <div class="mock-dash__sub">38 assets active · Updated 4s ago</div>
+                </div>
+                <div class="mock-dash__status">
+                  <span class="dot dot--green"></span> All Systems
+                </div>
+              </div>
+              <div class="mock-dash__map">
+                <svg viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" class="mock-dash__map-svg">
+                  <!-- Terrain -->
+                  <rect width="400" height="220" fill="#EEF2E6"/>
+                  <path d="M0 160 Q 100 140 200 160 T 400 150 L 400 220 L 0 220 Z" fill="#DDE4D2"/>
+                  <path d="M0 180 Q 120 170 240 185 T 400 180 L 400 220 L 0 220 Z" fill="#CDD7BE"/>
+                  <!-- Roads -->
+                  <path d="M-10 120 C 80 110, 160 140, 220 115 S 380 100, 420 110" stroke="#FFFFFF" stroke-width="6" fill="none" stroke-linecap="round"/>
+                  <path d="M80 -10 C 90 60, 140 110, 130 220" stroke="#FFFFFF" stroke-width="4" fill="none" stroke-linecap="round"/>
+                  <path d="M280 -10 C 270 80, 310 140, 300 220" stroke="#FFFFFF" stroke-width="4" fill="none" stroke-linecap="round"/>
+                  <!-- Geofence -->
+                  <path d="M190 70 L 300 80 L 310 160 L 180 150 Z" fill="rgba(244,121,32,0.08)" stroke="#F47920" stroke-width="1.5" stroke-dasharray="4 3"/>
+                  <!-- Pins -->
+                  <g class="pin"><circle cx="130" cy="115" r="10" fill="rgba(22,163,74,0.18)"/><circle cx="130" cy="115" r="5" fill="#16A34A" stroke="#fff" stroke-width="1.5"/></g>
+                  <g class="pin"><circle cx="220" cy="108" r="10" fill="rgba(22,163,74,0.18)"/><circle cx="220" cy="108" r="5" fill="#16A34A" stroke="#fff" stroke-width="1.5"/></g>
+                  <g class="pin"><circle cx="260" cy="130" r="10" fill="rgba(244,121,32,0.22)"/><circle cx="260" cy="130" r="5" fill="#F47920" stroke="#fff" stroke-width="1.5"/></g>
+                  <g class="pin"><circle cx="70" cy="150" r="10" fill="rgba(22,163,74,0.18)"/><circle cx="70" cy="150" r="5" fill="#16A34A" stroke="#fff" stroke-width="1.5"/></g>
+                  <g class="pin"><circle cx="340" cy="90" r="10" fill="rgba(22,163,74,0.18)"/><circle cx="340" cy="90" r="5" fill="#16A34A" stroke="#fff" stroke-width="1.5"/></g>
+                  <g class="pin"><circle cx="190" cy="170" r="10" fill="rgba(220,38,38,0.18)"/><circle cx="190" cy="170" r="5" fill="#DC2626" stroke="#fff" stroke-width="1.5"/></g>
+                </svg>
+              </div>
+              <div class="mock-dash__rows">
+                <div class="mock-row">
+                  <div class="mock-row__icon">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+                  </div>
+                  <div class="mock-row__main">
+                    <div class="mock-row__name">CAT 336 Excavator · #E-2281</div>
+                    <div class="mock-row__meta">Route 45 · Engine running · Fuel 72%</div>
+                  </div>
+                  <div class="mock-row__time">Now</div>
+                </div>
+                <div class="mock-row">
+                  <div class="mock-row__icon mock-row__icon--warn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F47920" stroke-width="2.5"><path d="M12 9v4M12 17h.01M10.3 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.7 3.86a2 2 0 0 0-3.4 0z"/></svg>
+                  </div>
+                  <div class="mock-row__main">
+                    <div class="mock-row__name">Light Tower · #LT-118</div>
+                    <div class="mock-row__meta">Geofence exit · Site B</div>
+                  </div>
+                  <div class="mock-row__time">1m</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Floating chips -->
+      <div class="chip chip--a">
+        <span class="dot dot--green"></span>
+        Engine Running
+      </div>
+      <div class="chip chip--b">
+        <span class="dot dot--orange"></span>
+        Updated 4s ago
+      </div>
+      <div class="chip chip--c">
+        <strong>72%</strong> Fuel
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3. LOGO BAR ============ -->
+<section class="logobar">
+  <div class="container">
+    <p class="logobar__label">Trusted by 10,000+ teams across construction, energy, and equipment rental</p>
+    <div class="logobar__logos">
+      <div class="wordmark">Blackout Energy</div>
+      <div class="wordmark">Mobilight Intl.</div>
+      <div class="wordmark">SCS Lights</div>
+      <div class="wordmark">Bud Samuel Co.</div>
+      <div class="wordmark">Westwind Rental</div>
+      <div class="wordmark">Granite Peak Ops</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. PRODUCT SHOWCASE ============ -->
+<section class="section section--alt" id="product">
+  <div class="container">
+    <div class="section__head">
+      <span class="overline">The Platform</span>
+      <h2>One dashboard. Complete visibility.</h2>
+      <p class="section__lede">Every asset, every metric, every alert — in a single place your team actually wants to use.</p>
+    </div>
+
+    <div class="tabs" id="tabs">
+      <div class="tabs__bar" role="tablist">
+        <button class="tabs__btn tabs__btn--active" role="tab" data-tab="map">Live Map</button>
+        <button class="tabs__btn" role="tab" data-tab="equipment">Equipment Detail</button>
+        <button class="tabs__btn" role="tab" data-tab="alerts">Alerts &amp; Reports</button>
+        <button class="tabs__btn" role="tab" data-tab="mobile">Mobile App</button>
+      </div>
+
+      <div class="tabs__panels">
+        <div class="tabs__panel tabs__panel--active" data-panel="map">
+          <div class="tabs__panel-grid">
+            <div>
+              <h3>See every asset, instantly.</h3>
+              <p>A live map with sub-minute GPS refresh, geofence boundaries, and breadcrumb trails. Zoom from a continent to a single job site in one gesture.</p>
+              <ul class="check-list">
+                <li>Real-time pin updates across unlimited equipment</li>
+                <li>Custom geofences with entry/exit alerts</li>
+                <li>Complete location history, searchable by date</li>
+              </ul>
+            </div>
+            <div class="tabs__visual">
+              <img src="assets/imac.png" alt="RoviTracker live map on desktop" loading="lazy" />
+            </div>
+          </div>
+        </div>
+
+        <div class="tabs__panel" data-panel="equipment">
+          <div class="tabs__panel-grid">
+            <div>
+              <h3>Every metric that matters.</h3>
+              <p>Drill into any asset to see engine hours, fuel burn, battery voltage, temperature, and tamper status — all on a timeline you can share.</p>
+              <ul class="check-list">
+                <li>Fuel, engine hours, battery, temperature</li>
+                <li>Maintenance schedules driven by actual usage</li>
+                <li>Hardware-agnostic — any make, any model</li>
+              </ul>
+            </div>
+            <div class="tabs__visual">
+              <img src="assets/devices-list.png" alt="Equipment device list" loading="lazy" />
+            </div>
+          </div>
+        </div>
+
+        <div class="tabs__panel" data-panel="alerts">
+          <div class="tabs__panel-grid">
+            <div>
+              <h3>Alerts that cut through noise.</h3>
+              <p>After-hours ignition, unauthorized movement, low fuel, missed maintenance — delivered only when they matter, to the phones that matter.</p>
+              <ul class="check-list">
+                <li>Per-user alert routing by asset group</li>
+                <li>Scheduled reports by email or Slack</li>
+                <li>CSV exports for accounting and billing</li>
+              </ul>
+            </div>
+            <div class="tabs__visual">
+              <img src="assets/tag-on-asset.png" alt="Asset alert detail view" loading="lazy" />
+            </div>
+          </div>
+        </div>
+
+        <div class="tabs__panel" data-panel="mobile">
+          <div class="tabs__panel-grid">
+            <div>
+              <h3>Built for the job site.</h3>
+              <p>A mobile app your crew will actually open. Quick asset lookups, one-tap check-ins, and offline-safe data when cell coverage is sketchy.</p>
+              <ul class="check-list">
+                <li>iOS and Android, full feature parity</li>
+                <li>Offline caching for remote sites</li>
+                <li>Scan BLE tags with the built-in camera</li>
+              </ul>
+            </div>
+            <div class="tabs__visual">
+              <img src="assets/ipad.png" alt="RoviTracker mobile experience" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. FEATURE-BENEFIT BLOCKS ============ -->
+<section class="section" id="features">
+  <div class="container">
+
+    <div class="feature feature--left">
+      <div class="feature__text">
+        <span class="overline">Real-Time Tracking</span>
+        <h2>Stop wondering where your equipment is.</h2>
+        <p>See every asset on a live map with GPS accuracy. Set geofences around job sites and get instant alerts when equipment moves outside the boundary. Review complete location history and breadcrumb trails to understand utilization patterns.</p>
+        <ul class="check-list">
+          <li>GPS tracking + geofencing</li>
+          <li>Location history + breadcrumb trails</li>
+          <li>Unlimited equipment — any make, any model</li>
+        </ul>
+      </div>
+      <div class="feature__visual">
+        <div class="device-frame device-frame--laptop">
+          <img src="assets/imac.png" alt="Live map view" loading="lazy" />
+        </div>
+      </div>
+    </div>
+
+    <div class="feature feature--right">
+      <div class="feature__text">
+        <span class="overline">Maintenance &amp; Monitoring</span>
+        <h2>Prevent breakdowns before they cost you a job.</h2>
+        <p>Monitor fuel levels, engine hours, battery voltage, and temperature across your entire fleet. Automated maintenance scheduling based on actual usage data — not calendar guesses — keeps your equipment running and your crews productive.</p>
+        <ul class="check-list">
+          <li>Fuel, engine hours, battery &amp; temperature</li>
+          <li>Automated maintenance alerts based on usage</li>
+          <li>Reduce downtime and emergency repair costs</li>
+        </ul>
+      </div>
+      <div class="feature__visual">
+        <div class="device-frame device-frame--laptop">
+          <img src="assets/devices-list.png" alt="Equipment health dashboard" loading="lazy" />
+        </div>
+      </div>
+    </div>
+
+    <div class="feature feature--left">
+      <div class="feature__text">
+        <span class="overline">Protection &amp; Alerts</span>
+        <h2>Your equipment. Protected 24/7.</h2>
+        <p>Get instant notifications for unauthorized movement, after-hours ignition, and tamper attempts. RoviTracker's theft recovery features help law enforcement locate and recover stolen assets — fast.</p>
+        <ul class="check-list">
+          <li>Real-time theft alerts &amp; unauthorized movement detection</li>
+          <li>After-hours ignition and tamper notifications</li>
+          <li>Law enforcement collaboration for recovery</li>
+        </ul>
+      </div>
+      <div class="feature__visual">
+        <div class="device-frame device-frame--laptop">
+          <img src="assets/tag-on-asset.png" alt="Theft alert view" loading="lazy" />
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ 6. METRICS BANNER ============ -->
+<section class="metrics">
+  <div class="container">
+    <div class="metrics__grid">
+      <div class="metric">
+        <div class="metric__num">50M+</div>
+        <div class="metric__label">Data points processed monthly</div>
+      </div>
+      <div class="metric">
+        <div class="metric__num">10,000+</div>
+        <div class="metric__label">Teams using RoviTracker</div>
+      </div>
+      <div class="metric">
+        <div class="metric__num">99.9%</div>
+        <div class="metric__label">Platform uptime</div>
+      </div>
+      <div class="metric">
+        <div class="metric__num">24/7</div>
+        <div class="metric__label">U.S.-based support</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 7. TESTIMONIALS ============ -->
+<section class="section section--alt" id="testimonials">
+  <div class="container">
+    <div class="section__head">
+      <span class="overline">Customer Stories</span>
+      <h2>Teams that track smarter.</h2>
+    </div>
+
+    <div class="testimonials">
+      <article class="testimonial">
+        <div class="testimonial__result">Saves time weekly</div>
+        <blockquote>"Since I've started using RoviTracker, it has allowed me to save time and money on billing. I can track on the go and be sure that every piece of equipment is accounted for."</blockquote>
+        <div class="testimonial__who">
+          <div class="avatar" aria-hidden="true">DM</div>
+          <div>
+            <div class="testimonial__name">Danny Morton</div>
+            <div class="testimonial__role">Operations · Blackout Energy Services</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="testimonial">
+        <div class="testimonial__result">90% lower emissions</div>
+        <blockquote>"By utilizing the latest in technology we are delivering a light tower that reduces operational costs and emissions by nearly 90%. An integral part of our ability to utilize the hybrid light tower is RoviTracker."</blockquote>
+        <div class="testimonial__who">
+          <div class="avatar" aria-hidden="true">JB</div>
+          <div>
+            <div class="testimonial__name">Justin Burnett</div>
+            <div class="testimonial__role">President · Mobilight International</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="testimonial">
+        <div class="testimonial__result">Labor costs reinvested</div>
+        <blockquote>"The RoviTracker GPS system installed on our hybrid light towers has created positive enhancements to our core business. It has enabled our company to save money and labor costs that have been reinvested back into the business."</blockquote>
+        <div class="testimonial__who">
+          <div class="avatar" aria-hidden="true">CN</div>
+          <div>
+            <div class="testimonial__name">Chris Neel</div>
+            <div class="testimonial__role">Owner · SCS Lights</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="testimonial">
+        <div class="testimonial__result">Monitor from the shop</div>
+        <blockquote>"Great system. Love it. RoviTracker saves time — I don't have to go to the field but every couple of months because I can monitor equipment from the shop."</blockquote>
+        <div class="testimonial__who">
+          <div class="avatar" aria-hidden="true">SW</div>
+          <div>
+            <div class="testimonial__name">Samuel Welding</div>
+            <div class="testimonial__role">Owner · Bud Samuel</div>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="section__foot">
+      <a href="#" class="text-link">Read more customer stories →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 8. PRICING ============ -->
+<section class="section" id="pricing">
+  <div class="container">
+    <div class="section__head">
+      <span class="overline">Plans</span>
+      <h2>Simple, transparent pricing.</h2>
+      <p class="section__lede">Every plan includes unlimited users, real-time tracking, and U.S.-based support.</p>
+
+      <div class="toggle" id="billingToggle" role="group" aria-label="Billing period">
+        <button class="toggle__btn toggle__btn--active" data-period="monthly">Monthly</button>
+        <button class="toggle__btn" data-period="annual">Annual <span class="toggle__save">Save 20%</span></button>
+      </div>
+    </div>
+
+    <div class="pricing">
+      <article class="plan">
+        <h3 class="plan__name">Starter</h3>
+        <div class="plan__price">
+          <span class="plan__amount" data-monthly="$24" data-annual="$19">$24</span>
+          <span class="plan__unit">/asset/mo</span>
+        </div>
+        <p class="plan__desc">For small crews getting a handle on where their equipment is.</p>
+        <a href="#" class="btn btn--outline btn--block">Start Free Trial</a>
+        <p class="plan__meta">14-day free trial · No credit card</p>
+        <ul class="plan__features">
+          <li>Up to 25 tracked assets</li>
+          <li>Real-time GPS &amp; geofencing</li>
+          <li>Location history (90 days)</li>
+          <li>Email alerts</li>
+          <li>Mobile app (iOS + Android)</li>
+        </ul>
+      </article>
+
+      <article class="plan plan--featured">
+        <div class="plan__badge">Most Popular</div>
+        <h3 class="plan__name">Professional</h3>
+        <div class="plan__price">
+          <span class="plan__amount" data-monthly="$39" data-annual="$31">$39</span>
+          <span class="plan__unit">/asset/mo</span>
+        </div>
+        <p class="plan__desc">For growing fleets that need maintenance, security, and reporting.</p>
+        <a href="#" class="btn btn--primary btn--block">Start Free Trial</a>
+        <p class="plan__meta">14-day free trial · No credit card</p>
+        <ul class="plan__features">
+          <li>Unlimited tracked assets</li>
+          <li>Everything in Starter</li>
+          <li>Maintenance scheduling</li>
+          <li>Theft alerts &amp; recovery tools</li>
+          <li>Custom reports &amp; CSV export</li>
+          <li>Priority support</li>
+        </ul>
+      </article>
+
+      <article class="plan">
+        <h3 class="plan__name">Enterprise</h3>
+        <div class="plan__price">
+          <span class="plan__amount">Custom</span>
+        </div>
+        <p class="plan__desc">For large fleets and multi-location operations with custom needs.</p>
+        <a href="#" class="btn btn--outline btn--block">Contact Sales</a>
+        <p class="plan__meta">Dedicated onboarding &amp; SLA</p>
+        <ul class="plan__features">
+          <li>Everything in Professional</li>
+          <li>Dedicated account manager</li>
+          <li>Custom integrations &amp; API</li>
+          <li>Volume discounts</li>
+          <li>SSO &amp; audit logs</li>
+          <li>99.9% uptime SLA</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="section__foot">
+      <a href="#" class="text-link">Compare all features →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 9. ADD-ONS ============ -->
+<section class="section section--alt">
+  <div class="container">
+    <div class="section__head">
+      <span class="overline">Add-Ons</span>
+      <h2>Extend your platform.</h2>
+    </div>
+
+    <div class="addons">
+      <article class="addon">
+        <div class="addon__badge">RoviCam</div>
+        <h3>Video surveillance for anything.</h3>
+        <p>A plug-and-play camera add-on that puts eyes on your job site. Stream live, review footage on the timeline, and trigger clips from geofence events.</p>
+        <a href="#" class="text-link">Learn more →</a>
+      </article>
+
+      <article class="addon">
+        <div class="addon__badge">BLE Tags</div>
+        <h3>Track tools for pennies per month.</h3>
+        <p>Bluetooth tags for hand tools, attachments, and small assets. Minimal airtime fee, long battery life, automatic check-in when near a tracked vehicle.</p>
+        <a href="#" class="text-link">Learn more →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 10. FAQ ============ -->
+<section class="section" id="faq">
+  <div class="container container--narrow">
+    <div class="section__head">
+      <span class="overline">FAQ</span>
+      <h2>Frequently asked questions.</h2>
+    </div>
+
+    <div class="faq" id="faqList">
+      <details class="faq__item">
+        <summary>How long does setup take?<span class="faq__icon" aria-hidden="true"></span></summary>
+        <div class="faq__body">Minutes, not days. Plug the device into the OBD or hardwire port, log in, and the asset appears on your map. Most customers have their first 10 assets online in under 30 minutes.</div>
+      </details>
+      <details class="faq__item">
+        <summary>Do I need to buy specific hardware?<span class="faq__icon" aria-hidden="true"></span></summary>
+        <div class="faq__body">RoviTracker is hardware-agnostic — it works with any make and model of equipment. We also sell our own devices if you want a turnkey solution.</div>
+      </details>
+      <details class="faq__item">
+        <summary>Is there a contract or commitment?<span class="faq__icon" aria-hidden="true"></span></summary>
+        <div class="faq__body">Month-to-month plans are available on Starter and Professional. Annual plans save you 20%. Enterprise has a one-year minimum.</div>
+      </details>
+      <details class="faq__item">
+        <summary>What happens to my data if I cancel?<span class="faq__icon" aria-hidden="true"></span></summary>
+        <div class="faq__body">You can export everything — location history, maintenance logs, reports — as CSV or via API. No lock-in, no data hostage.</div>
+      </details>
+      <details class="faq__item">
+        <summary>Do you offer volume discounts?<span class="faq__icon" aria-hidden="true"></span></summary>
+        <div class="faq__body">Yes. Fleets over 100 assets qualify for tiered discounts. Contact sales for a custom quote.</div>
+      </details>
+      <details class="faq__item">
+        <summary>What kind of support do you provide?<span class="faq__icon" aria-hidden="true"></span></summary>
+        <div class="faq__body">U.S.-based support by phone, email, and chat. Professional plans get a 4-hour first-response SLA. Enterprise customers get a dedicated account manager.</div>
+      </details>
+      <details class="faq__item">
+        <summary>Is my data secure?<span class="faq__icon" aria-hidden="true"></span></summary>
+        <div class="faq__body">All data is encrypted in transit and at rest. We run on SOC 2-compliant infrastructure with role-based access control and audit logging on Enterprise plans.</div>
+      </details>
+      <details class="faq__item">
+        <summary>Can I try it before committing?<span class="faq__icon" aria-hidden="true"></span></summary>
+        <div class="faq__body">Yes — 14-day free trial, no credit card required. You get full access to the Professional plan to evaluate on your own fleet.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 11. FINAL CTA ============ -->
+<section class="finalcta">
+  <div class="container">
+    <h2>Your equipment shouldn't be a mystery.</h2>
+    <p>Join 10,000+ teams who know exactly where every asset is, what condition it's in, and when it needs attention.</p>
+    <a href="#" class="btn btn--primary btn--xl">Start your free trial</a>
+    <p class="finalcta__reassure">No credit card required · Setup in minutes · Cancel anytime</p>
+    <div class="finalcta__micro">
+      <div class="avatar avatar--sm" aria-hidden="true">DM</div>
+      <p>"Best investment we've made for our fleet." <span>— Danny Morton, Blackout Energy</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 12. FOOTER ============ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <img src="assets/rovitracker-logo.png" alt="RoviTracker" class="footer__logo" />
+        <p>GPS asset tracking for teams that move real things.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="Twitter">𝕏</a>
+          <a href="#" aria-label="YouTube">▶</a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>Product</h4>
+        <a href="#">Platform</a>
+        <a href="#">RoviCam</a>
+        <a href="#">BLE Tags</a>
+        <a href="#">Integrations</a>
+        <a href="#">Mobile App</a>
+        <a href="#">What's New</a>
+      </div>
+      <div class="footer__col">
+        <h4>Resources</h4>
+        <a href="#">Blog</a>
+        <a href="#">Help Center</a>
+        <a href="#">API Documentation</a>
+        <a href="#">Case Studies</a>
+        <a href="#">Webinars</a>
+        <a href="#">System Status</a>
+      </div>
+      <div class="footer__col">
+        <h4>Company</h4>
+        <a href="#">About</a>
+        <a href="#">Careers</a>
+        <a href="#">Contact</a>
+        <a href="#">Press Kit</a>
+        <a href="#">Partners</a>
+        <a href="#">Security</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="footer__legal">
+        ©2026 RoviTracker, LLC · <a href="#">Privacy Policy</a> · <a href="#">Terms of Service</a> · <a href="#">Cookie Settings</a>
+      </div>
+      <div class="footer__badges">
+        <span class="badge">SOC 2</span>
+        <span class="badge">G2 · 4.7★</span>
+        <span class="badge">Capterra · 4.8★</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Mobile sticky CTA -->
+<a href="#" class="mobile-cta">Start Free Trial</a>
+
+<script src="script.js"></script>
+</body>
+</html>
